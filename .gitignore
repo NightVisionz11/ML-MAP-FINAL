@@ -1,0 +1,8 @@
+models/
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+data/
+.venv/
+node_modules/
